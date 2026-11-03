@@ -8,7 +8,7 @@
 
 * **Arrays & Hashing** `(2/9)`
   * [Contains Duplicate](/0217_Contains_Duplicate.md)
-  * [Valid Anagram](/0242_VAlid_Anagram.md)
+  * [Valid Anagram](/0242_Valid_Anagram.md)
 
 * **Two Pointers** `(0/5)`
 
