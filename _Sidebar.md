@@ -6,13 +6,11 @@
 
 ### 🧩 Categories
 
-* **Arrays & Hashing** `(0/9)`
-  * [Contains Duplicate](Arrays-and-Hashing-Contains-Duplicate)
-  * [Valid Anagram](Arrays-and-Hashing-Valid-Anagram)
-  * [Two Sum](Arrays-and-Hashing-Two-Sum)
+* **Arrays & Hashing** `(2/9)`
+  * [Contains Duplicate](/0217_Contains_Duplicate.md)
+  * [Valid Anagram](/0242_VAlid_Anagram.md)
 
 * **Two Pointers** `(0/5)`
-  * [Valid Palindrome](Two-Pointers-Valid-Palindrome)
 
 * **Sliding Window** `(0/6)`
 
